@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المسبحة الإلكترونية - صدقة جارية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tasbeeh-container">
+        <div class="header-text">صدقة جارية لروح جدي رحمه الله</div>
+        
+        <!-- مكان عرض الذكر الحالي -->
+        <div class="dhikr-display" id="dhikrText">سبحان الله</div>
+        
+        <!-- شاشة العداد -->
+        <div class="counter-display" id="counter">0</div>
+        
+        <!-- زر التسبيح الأساسي -->
+        <button class="btn btn-count" id="countBtn">اضغط للتسبيح</button>
+        
+        <!-- أزرار التحكم -->
+        <div class="control-buttons">
+            <button class="btn btn-next" id="nextDhikrBtn">الذكر التالي</button>
+            <button class="btn btn-reset" id="resetBtn">تصفير</button>
+        </div>
+    </div>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* خلفية متدرجة بألوان هادئة ومريحة للعين */
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    direction: rtl;
+    padding: 20px;
+}
+
+.tasbeeh-container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 25px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 100%;
+    max-width: 380px;
+}
+
+.header-text {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.dhikr-display {
+    font-size: 22px;
+    color: #2c3e50;
+    min-height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding: 0 10px;
+    border-bottom: 2px dashed #e2e8f0;
+}
+
+.counter-display {
+    font-size: 72px;
+    font-weight: bold;
+    color: #27ae60;
+    background: #f4f9f5;
+    padding: 15px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    border: 2px solid #e8f5e9;
+    box-shadow: inset 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.btn {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-count {
+    background: #27ae60;
+    color: white;
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.btn-count:active {
+    transform: scale(0.97);
+    box-shadow: 0 3px 10px rgba(39, 174, 96, 0.4);
+}
+
+.control-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-next {
+    background: #2980b9;
+    color: white;
+    font-size: 15px;
+    padding: 12px;
+}
+
+.btn-reset {
+    background: #c0392b;
+    color: white;
+    font-size: 15px;
+    padding: 12px;
+    flex-width: 40%;
+}
+
+.btn-next:active, .btn-reset:active {
+    transform: scale(0.97);
+}
+
+    <script src="script.js"></script>
+</body>
+</html>
